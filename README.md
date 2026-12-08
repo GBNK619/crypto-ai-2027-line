@@ -9,7 +9,7 @@ A program that writes one bold prediction line for crypto and AI in 2027.
 ## Run it
 
 ```sh
-deno run --allow-write --allow-env main.ts
+node main.ts
 ```
 
 ---
